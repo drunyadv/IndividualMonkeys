@@ -1,0 +1,17 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement name="terminal" style="display:none; flex-grow:1; flex-direction:row; align-items:center; justify-content:center; background-color:rgb(24,41,49); color:rgb(247,244,222); padding-left:12px; padding-right:20px;">
+        <ui:VisualElement name="frame" style="width:450px; height:480px; align-items:center; justify-content:center; -unity-background-scale-mode:scale-to-fit;">
+            <ui:VisualElement name="board" style="width:352px; height:352px; flex-direction:row; flex-wrap:wrap;">
+                <ui:Button name="a" tooltip="Верхний левый сектор"/><ui:Button name="b" tooltip="Верхний правый сектор"/>
+                <ui:Button name="c" tooltip="Нижний левый сектор"/><ui:Button name="d" tooltip="Нижний правый сектор"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement style="flex-grow:1; flex-basis:0; margin-left:8px; padding-left:14px; border-left-width:2px; border-left-color:rgb(68,89,94);">
+            <ui:Label text="Свет отсека" style="font-size:35px; -unity-font-style:bold; color:rgb(255,206,119);"/>
+            <ui:Label name="progress" style="font-size:24px; color:rgb(191,244,224); margin-top:5px;"/>
+            <ui:Label name="response" style="height:146px; margin-top:12px; font-size:28px; color:white; white-space:normal;"/>
+            <ui:Button name="submit" text="Проверить" style="height:60px; font-size:26px; background-color:rgb(244,185,88); color:rgb(23,34,39);"/>
+            <ui:Button name="close" text="Отойти" style="height:50px; margin-top:8px; font-size:24px; background-color:rgb(51,69,75); color:white;"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

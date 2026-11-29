@@ -1,0 +1,24 @@
+# Unity local and generated files
+**/[Ll]ibrary/
+**/[Tt]emp/
+**/[Oo]bj/
+**/[Bb]uild/
+**/[Bb]uilds/
+**/[Ll]ogs/
+**/[Uu]ser[Ss]ettings/
+**/[Mm]emoryCaptures/
+**/[Rr]ecordings/
+**/.plastic/
+**/.vs/
+**/.vscode/
+**/.idea/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.unitypackage
+.DS_Store
+Thumbs.db
+
+# Local rehearsal notes
+/Individual/Для команды.md

@@ -1,0 +1,6 @@
+@import url("unity-theme://default");
+
+#board Button:hover, #board Button:focus {
+    border-width: 3px;
+    border-color: rgb(164, 223, 207);
+}
